@@ -1,6 +1,6 @@
 **# What does gFTPDeny stand for?**
 * gFTPDeny stands for:
-**g:** (All of my plugins start with a lowercase g so they can be found together easily inside of a plugin folder. [g]  stands for the "g" is ShlobdonG).  
+**g:** (All of my plugins start with a lowercase g so they can be found together easily inside of a plugin folder. [g]  stands for the "g" in my in-game username ShlobdonG).  
 
 **F:** Factions  
  
