@@ -1,9 +1,13 @@
 **# What does gFTPDeny stand for?**
 * gFTPDeny stands for:
-**g:** (All of my plugins start with a lowercase g so they can be found together easily inside of a plugin folder. [g] stands for the "g" is ShlobdonG).
-**F:** Factions 
-**TP:** Teleport
-**Deny:** Deny
+**g:** (All of my plugins start with a lowercase g so they can be found together easily inside of a plugin folder. [g]  stands for the "g" is ShlobdonG).  
+
+**F:** Factions  
+ 
+**TP:** Teleport  
+
+**Deny:** Deny  
+
 
 **# What does gFTPDeny do?**
 * The plugin allows faction server owners to disable TPing in certain claims depending on relation of that factions claim to the relation of the players faction that is trying to TP.
